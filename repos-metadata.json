@@ -319,9 +319,9 @@
       "tsconnect"
     ],
     "stargazers_count": 1,
-    "lastActivityDate": "2026-12-09T09:42:06Z",
+    "lastActivityDate": "2026-12-10T11:27:20Z",
     "type": "release",
-    "releaseVersion": "1.27.0",
+    "releaseVersion": "1.28.0",
     "downloads": 1,
     "language": "TypeScript"
   },
